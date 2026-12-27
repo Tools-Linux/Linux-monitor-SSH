@@ -1,5 +1,7 @@
 # SSH Monitor
 
+> 🇫🇷 **Français** : [Lire la documentation en français (README.fr.md)](README.fr.md)
+
 SSH Monitor is a lightweight security tool that monitors SSH connections in real time and sends Discord webhook notifications whenever an unauthorized user connects to your server.
 
 It is designed to help system administrators quickly detect suspicious SSH activity and respond to potential unauthorized access.
