@@ -103,3 +103,5 @@ Les contributions sont les bienvenues ! Consultez [CONTRIBUTING.md](CONTRIBUTING
 ## Licence
 
 Ce projet est distribué sous licence MIT. Voir [LICENSE](LICENSE).
+
+Copyright © 2026 **Tools-Linux**.
